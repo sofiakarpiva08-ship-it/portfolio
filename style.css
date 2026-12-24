@@ -419,5 +419,5 @@ html:has(.feed-modal[open]) {overflow:hidden}
 @media(max-width:680px){.hero-title{font-size:8.16vw}.hero-copy .specialties{font-size:clamp(1.5rem,6.93vw,2.4rem)}.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-copy{min-width:0}.hero-copy p{font-size:.98rem}.portrait{height:clamp(310px,96vw,480px)}}
 @media(max-width:370px){.showcase,.cases,.hero-grid,.strategy-service,.service,.section-head,.process-grid,.contact-inner{grid-template-columns:minmax(0,1fr)}.big-title{font-size:8vw}.section-head h2{font-size:8.4vw}.contact h2{font-size:9vw}.wrap{width:calc(100% - 32px)}.hero-copy .button{font-size:.725rem}.hero-copy .specialties{font-size:6.93vw}.hero-title{font-size:8vw}.bio-copy h2{font-size:7vw}}
 /* Close portrait in the introduction, preserving the original file. */
-.bio-photo{width:100%;aspect-ratio:1/1;overflow:hidden;border-radius:17px;position:relative}
-.bio-photo img{position:absolute;width:154%;max-width:none;left:-34%;height:auto;top:-42%;border-radius:0}
+.bio-photo{width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:17px;position:relative}
+.bio-photo img{position:absolute;width:100%;max-width:none;left:0;height:auto;top:-5%;border-radius:0}
