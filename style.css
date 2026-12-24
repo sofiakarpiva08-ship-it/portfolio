@@ -365,3 +365,56 @@ html:has(.feed-modal[open]) {overflow:hidden}
 .example-work .sample-post {max-width:650px;margin:6px 0 28px;background:#fff}
 .example-work .sample-post h3 {margin-top:0}
 .example-work .sample-post small {color:#80505b}
+
+/* Keep the subject aligned with the lower edge of the hero. */
+.portrait{position:relative;align-self:stretch;isolation:isolate;overflow:hidden;min-height:410px}
+.portrait img{position:absolute;max-width:none;width:auto;height:120%;bottom:-1px;left:50%;transform:translateX(-50%)}
+.portrait:before{content:"";position:absolute;inset:1% 0 -38%;background:radial-gradient(ellipse closest-side,#eccacb54 0%,#eccacb24 55%,transparent 99%);z-index:-1}
+.demo-jump{display:inline-flex;align-items:center;gap:.55em;font-weight:650;font-size:.94rem;line-height:1.45;color:var(--pink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.32em;text-decoration-color:#eccacb91}
+.demo-jump:hover{color:white;text-decoration-color:currentColor}
+.demo-jump:after{content:"↗";text-decoration:none;font:1.14em Arial}
+.demo-jump:focus-visible{outline:2px solid currentColor;outline-offset:6px}
+:is(.hero-copy,.intro-text) .demo-jump{margin:0 0 24px}
+.ai-skill .demo-jump{margin-top:12px}
+#assistant{scroll-margin-top:86px}
+@media(max-width:480px){.demo-jump{font-size:.875rem}}
+.hero-grid{min-height:0;grid-template-columns:1.15fr 1fr}
+.hero{padding-top:27px}
+.hero-top{color:#d7c9c8}
+.hero-title{margin:24px 0 10px;font-size:clamp(2rem,6.6vw,6.3rem)}
+.hero-copy{padding:30px 0 52px}
+.hero-copy .specialties{font-size:clamp(2rem,3.8vw,3.8rem);margin-bottom:26px}
+.hero-copy p{margin-bottom:12px;max-width:49ch;text-wrap:pretty;line-height:1.55}
+.portrait{margin-top:clamp(-112px,-7vw,-46px)}
+.strategy-text p,.service p,.metrics-service dd,.bio-copy p{text-wrap:pretty}
+#services .section-head{margin-bottom:34px}
+.strategy-service{padding-block:36px}
+.strategy-text{position:static}
+.metrics-service{padding:24px 30px}
+.metrics-service dl{margin:14px 0}
+.metrics-service dl div{padding:10px 0}
+.metrics-service dl div:last-child{padding-bottom:0}
+.metrics-service dt{font-size:.97rem}
+.metrics-service dd,.metrics-service p{font-size:.94rem}
+.service .n,.strategy-text .n{color:var(--pink)}
+#process,#contact{scroll-margin-top:68px}
+@media(max-width:1030px){.hero-grid{grid-template-columns:1.15fr 1fr;gap:8px}.hero-actions .button{padding-inline:15px}.hero-title{font-size:6.25vw}.portrait{margin-top:-36px;max-height:565px;align-self:end;height:100%}}
+@media(max-width:850px){.hero-grid{grid-template-columns:1.2fr 1fr}.portrait{margin:0 -16px 0 0;max-height:64vw}.hero-copy{padding:22px 0 34px}.hero-copy .specialties{font-size:4.7vw}.hero-copy p{font-size:1rem}.hero-title{font-size:7vw}}
+@media(max-width:680px){
+  .hero{padding-top:20px}.hero-grid{grid-template-columns:1fr;gap:0}.hero-title{font-size:8.6vw;margin:21px 0 0}
+  .hero-copy{padding:23px 0 0}.hero-copy .specialties{font-size:clamp(1.7rem,7.1vw,2.4rem);line-height:1.09;margin-bottom:19px}
+  .hero-copy .specialties br{display:none}.hero-copy .specialties .script{font-size:1.32em}
+  .hero-copy p{font-size:1rem;line-height:1.5}.hero-copy .demo-jump{margin-bottom:20px}
+  .hero-copy .hero-actions{gap:9px;width:100%}.hero-copy .button{flex:auto;font-size:clamp(.75rem,3.2vw,.875rem);padding:10px 6px;min-height:44px}
+  .portrait{height:clamp(302px,89vw,455px);min-height:0;max-height:none;margin:20px 0 0}
+  .ticker{padding-block:12px}.ticker div{font-size:.88rem}
+  #services .section-head{gap:14px;margin-bottom:24px}.strategy-service{padding:24px 0}
+  .strategy-text h4{margin-top:20px}.metrics-service{padding:20px}.service{gap:10px;padding-block:24px}
+}
+.hero-title{font-size:min(6.22vw,6.1rem);letter-spacing:-.055em}
+.hero-copy .specialties{line-height:1.12}
+.hero-copy .specialties .script{line-height:.91}
+.hero-copy .demo-jump,.ai-skill .demo-jump{text-decoration:none;border-bottom:1px solid #eccacb91;padding-bottom:2px}
+@media(min-width:1031px){.portrait{left:2%}}
+@media(max-width:680px){.hero-title{font-size:8.16vw}.hero-copy .specialties{font-size:clamp(1.5rem,6.93vw,2.4rem)}.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-copy{min-width:0}.hero-copy p{font-size:.98rem}.portrait{height:clamp(310px,96vw,480px)}}
+@media(max-width:370px){.showcase,.cases,.hero-grid,.strategy-service,.service,.section-head,.process-grid,.contact-inner{grid-template-columns:minmax(0,1fr)}.big-title{font-size:8vw}.section-head h2{font-size:8.4vw}.contact h2{font-size:9vw}.wrap{width:calc(100% - 32px)}.hero-copy .button{font-size:.725rem}.hero-copy .specialties{font-size:6.93vw}.hero-title{font-size:8vw}.bio-copy h2{font-size:7vw}}
